@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# Dados: brutos e gerados ficam fora do git (ratings.csv tem 69 MB)
+# O script de download recria data/raw/; as amostras pequenas podem ir em data/sample/
+# O /* (em vez da pasta inteira) deixa o .gitkeep entrar, para a pasta existir no clone
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.zip
+
+# Modelos treinados e artefatos grandes
+models/
+*.pkl
+*.joblib
+*.npz
+*.parquet
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit (pode guardar segredos)
+.streamlit/secrets.toml
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

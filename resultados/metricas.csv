@@ -1,0 +1,5 @@
+modelo,k,nota_minima,precision@10,recall@10,cobertura,usuarios_avaliados,usuarios_elegiveis
+aleatorio,10,4,0.0016,0.0010,1.0000,53303,53303
+popularidade_positivos,10,4,0.0413,0.0268,0.0060,53303,53303
+conteudo_tags,10,4,0.0438,0.0302,0.7138,53303,53303
+svd_k100,10,4,0.0657,0.0439,0.1682,53303,53303

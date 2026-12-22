@@ -1,0 +1,5 @@
+# Configuração do pytest. O pythonpath = "." deixa os testes importarem
+# `src.dados` sem precisar instalar o projeto como pacote.
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

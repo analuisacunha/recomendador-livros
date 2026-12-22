@@ -1,0 +1,7 @@
+modelo,k,nota_minima,precision@10,recall@10,cobertura,usuarios_avaliados,usuarios_elegiveis,fatores,centralizar
+svd_k20_centralizada,10,4,0.0434,0.0366,0.0328,53165,53165,20,True
+svd_k50_centralizada,10,4,0.0418,0.0351,0.0477,53165,53165,50,True
+svd_k100_centralizada,10,4,0.0398,0.0335,0.0727,53165,53165,100,True
+svd_k20,10,4,0.0587,0.0495,0.0560,53165,53165,20,False
+svd_k50,10,4,0.0638,0.0539,0.1031,53165,53165,50,False
+svd_k100,10,4,0.0650,0.0548,0.1554,53165,53165,100,False

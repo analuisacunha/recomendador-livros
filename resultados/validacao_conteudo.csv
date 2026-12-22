@@ -1,0 +1,3 @@
+modelo,k,nota_minima,precision@10,recall@10,cobertura,usuarios_avaliados,usuarios_elegiveis,sublinear_tf
+conteudo_tags,10,4,0.0414,0.0356,0.7368,53165,53165,True
+conteudo_tags,10,4,0.0189,0.0164,0.5624,53165,53165,False

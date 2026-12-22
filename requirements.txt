@@ -1,0 +1,21 @@
+# Versões fixas para que o projeto rode igual em qualquer máquina.
+# Testado com Python 3.14 (o mesmo do Ecos da Colônia); exige Python 3.12 ou mais novo.
+
+# Dados e cálculo
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1          # matriz esparsa e svds (etapa 6)
+scikit-learn==1.10.0   # TF-IDF, similaridade de cosseno, TruncatedSVD
+
+# Download dos dados (etapa 1)
+requests==2.34.2
+
+# Gráficos e notebooks
+matplotlib==3.11.2
+jupyter==1.1.1
+
+# Testes
+pytest==9.2.0
+
+# Demo (etapa 8)
+streamlit==1.68.0

@@ -1,0 +1,4 @@
+modelo,k,nota_minima,precision@10,recall@10,cobertura,usuarios_avaliados,usuarios_elegiveis
+popularidade_contagem,10,4,0.0360,0.0297,0.0054,53165,53165
+popularidade_positivos,10,4,0.0403,0.0331,0.0053,53165,53165
+popularidade_media_bayesiana,10,4,0.0084,0.0068,0.0021,53165,53165
