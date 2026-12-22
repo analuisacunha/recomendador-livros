@@ -4,9 +4,6 @@ Projeto de portfólio (dados/IA): recomendador com o dataset goodbooks-10k,
 comparando popularidade, conteúdo por tags e SVD. Repositório público no
 futuro, então nada de dado bruto, segredo ou arquivo grande no git.
 
-As regras de trabalho com a Ana estão no `CLAUDE.md` da pasta `Jogos Universos`
-e valem aqui também.
-
 ## Como trabalhar neste projeto
 
 - **Uma etapa por sessão.** O plano está em `PLANO.md`. Leia antes de começar e faça só a etapa pedida.
