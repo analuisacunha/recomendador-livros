@@ -25,7 +25,7 @@ cada sessão termina num PARE: a Ana confere, e só então a próxima começa.
 | 6 | Modelo 3: SVD | concluída (2026-12-12) |
 | 7 | Comparação e análise dos resultados | concluída (2026-12-12) |
 | 8 | Demo em Streamlit | concluída (2026-12-12) |
-| 9 | README final e publicação | em andamento (falta publicar) |
+| 9 | README final e publicação | concluída (2026-12-22) |
 
 Ordem: 0 a 3 são a base e precisam vir nessa sequência. 4, 5 e 6 dependem da 3,
 mas não uma da outra. 7 depende de 4, 5 e 6. 8 depende de 7 (usa os modelos já
@@ -264,6 +264,7 @@ _Registre aqui cada decisão tomada durante as etapas, com a data._
 - 2026-12-22 (etapa 9): LICENSE MIT em nome de "Ana Cunha", o nome usado em 4 dos 5 repositórios públicos dela com licença; o texto é idêntico ao do projeto-cinema-ead.
 - 2026-12-22 (etapa 9): print da demo tirado pela Ana (`resultados/demo.png`, modo escuro do navegador) e incluído no README depois de Funcionalidades. Status do README: concluído.
 - 2026-12-22 (etapa 9): conferência antes do primeiro commit: 45 arquivos para o git, o maior com 320 KB (notebook 01); `data/raw/`, `data/processed/` (artefatos da demo) e `.venv/` ignorados. As métricas que a Ana gerou no Windows são idênticas às da sessão.
+- 2026-12-22 (etapa 9): publicado em https://github.com/analuisacunha/recomendador-livros (criado privado pela Ana, commit e push dela, depois aberto ao público). Conferido por um clone limpo: README, LICENSE e PLANO iguais aos da pasta, todas as imagens e links relativos do README existem, nenhum dado bruto no repositório.
 - 2026-12-11 (etapa 0): teste de fumaça `tests/test_ambiente.py` confere a versão do Python e se cada biblioteca importa, para o `pytest` já ter algo a rodar.
 
 ## Pendências
@@ -276,4 +277,3 @@ _Coisas notadas durante uma etapa que pertencem a outra._
 - Etapa 7: séries (Harry Potter, Jogos Vorazes) devem gerar recomendações óbvias de "próximo volume"; vale comentar na análise.
 - Etapa 5 ou v2: 2.200 pares do "quero ler" também têm nota (a pessoa marcou e depois leu). Se o `to_read.csv` for usado como sinal, tirar esses pares antes.
 
-- Etapa 9: conferir o link de clone do README quando o repositório existir no GitHub.
